@@ -1,0 +1,722 @@
+[
+  {
+    "id": "arsenal",
+    "name": "Arsenal",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "manchester_city",
+    "name": "Manchester City",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 6,
+    "developmentLevel": 7
+  },
+  {
+    "id": "manchester_united",
+    "name": "Manchester United",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "tottenham_hotspur",
+    "name": "Tottenham Hotspur",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "newcastle_united",
+    "name": "Newcastle United",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "aston_villa",
+    "name": "Aston Villa",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "brighton_and_hove_albion",
+    "name": "Brighton & Hove Albion",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "west_ham_united",
+    "name": "West Ham United",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "everton",
+    "name": "Everton",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "crystal_palace",
+    "name": "Crystal Palace",
+    "country": "England",
+    "league": "Premier League",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 7,
+    "developmentLevel": 7
+  },
+  {
+    "id": "real_madrid",
+    "name": "Real Madrid",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 6,
+    "developmentLevel": 7
+  },
+  {
+    "id": "atletico_madrid",
+    "name": "Atletico Madrid",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "athletic_club",
+    "name": "Athletic Club",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 6,
+    "developmentLevel": 5
+  },
+  {
+    "id": "real_sociedad",
+    "name": "Real Sociedad",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 6,
+    "developmentLevel": 5
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 5,
+    "developmentLevel": 4
+  },
+  {
+    "id": "villarreal",
+    "name": "Villarreal",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "sevilla",
+    "name": "Sevilla",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "real_betis",
+    "name": "Real Betis",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "celta_vigo",
+    "name": "Celta Vigo",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "osasuna",
+    "name": "Osasuna",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "getafe",
+    "name": "Getafe",
+    "country": "Spain",
+    "league": "La Liga",
+    "youthLevel": 2,
+    "developmentLevel": 3
+  },
+  {
+    "id": "inter_milan",
+    "name": "Inter Milan",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "ac_milan",
+    "name": "AC Milan",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "juventus",
+    "name": "Juventus",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "atalanta",
+    "name": "Atalanta",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "roma",
+    "name": "Roma",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "lazio",
+    "name": "Lazio",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "napoli",
+    "name": "Napoli",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 4,
+    "developmentLevel": 6
+  },
+  {
+    "id": "fiorentina",
+    "name": "Fiorentina",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "bologna",
+    "name": "Bologna",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "torino",
+    "name": "Torino",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "genoa",
+    "name": "Genoa",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "udinese",
+    "name": "Udinese",
+    "country": "Italy",
+    "league": "Serie A",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "bayern_munich",
+    "name": "Bayern Munich",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 6,
+    "developmentLevel": 7
+  },
+  {
+    "id": "borussia_dortmund",
+    "name": "Borussia Dortmund",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 7,
+    "developmentLevel": 6
+  },
+  {
+    "id": "bayer_leverkusen",
+    "name": "Bayer Leverkusen",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 6
+  },
+  {
+    "id": "rb_leipzig",
+    "name": "RB Leipzig",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "vfb_stuttgart",
+    "name": "VfB Stuttgart",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "eintracht_frankfurt",
+    "name": "Eintracht Frankfurt",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "wolfsburg",
+    "name": "Wolfsburg",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "borussia_monchengladbach",
+    "name": "Borussia Monchengladbach",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 4
+  },
+  {
+    "id": "freiburg",
+    "name": "Freiburg",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "werder_bremen",
+    "name": "Werder Bremen",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "mainz_05",
+    "name": "Mainz 05",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "hoffenheim",
+    "name": "Hoffenheim",
+    "country": "Germany",
+    "league": "Bundesliga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "paris_saint_germain",
+    "name": "Paris Saint-Germain",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 6,
+    "developmentLevel": 7
+  },
+  {
+    "id": "lyon",
+    "name": "Lyon",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 7,
+    "developmentLevel": 5
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "lille",
+    "name": "Lille",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 6,
+    "developmentLevel": 5
+  },
+  {
+    "id": "nice",
+    "name": "Nice",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "lens",
+    "name": "Lens",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "strasbourg",
+    "name": "Strasbourg",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "nantes",
+    "name": "Nantes",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "toulouse",
+    "name": "Toulouse",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "montpellier",
+    "name": "Montpellier",
+    "country": "France",
+    "league": "Ligue 1",
+    "youthLevel": 4,
+    "developmentLevel": 3
+  },
+  {
+    "id": "benfica",
+    "name": "Benfica",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 7,
+    "developmentLevel": 6
+  },
+  {
+    "id": "sporting_cp",
+    "name": "Sporting CP",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 7,
+    "developmentLevel": 6
+  },
+  {
+    "id": "porto",
+    "name": "Porto",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "braga",
+    "name": "Braga",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "vitoria_guimaraes",
+    "name": "Vitoria Guimaraes",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "boavista",
+    "name": "Boavista",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "famalicao",
+    "name": "Famalicao",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "rio_ave",
+    "name": "Rio Ave",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "estoril",
+    "name": "Estoril",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "casa_pia",
+    "name": "Casa Pia",
+    "country": "Portugal",
+    "league": "Primeira Liga",
+    "youthLevel": 2,
+    "developmentLevel": 3
+  },
+  {
+    "id": "ajax",
+    "name": "Ajax",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 7,
+    "developmentLevel": 6
+  },
+  {
+    "id": "psv_eindhoven",
+    "name": "PSV Eindhoven",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "feyenoord",
+    "name": "Feyenoord",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "az_alkmaar",
+    "name": "AZ Alkmaar",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 7,
+    "developmentLevel": 5
+  },
+  {
+    "id": "fc_twente",
+    "name": "FC Twente",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "utrecht",
+    "name": "Utrecht",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 5,
+    "developmentLevel": 4
+  },
+  {
+    "id": "heerenveen",
+    "name": "Heerenveen",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 4,
+    "developmentLevel": 4
+  },
+  {
+    "id": "groningen",
+    "name": "Groningen",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 4,
+    "developmentLevel": 3
+  },
+  {
+    "id": "sparta_rotterdam",
+    "name": "Sparta Rotterdam",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "vitesse",
+    "name": "Vitesse",
+    "country": "Netherlands",
+    "league": "Eredivisie",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "anderlecht",
+    "name": "Anderlecht",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 7,
+    "developmentLevel": 5
+  },
+  {
+    "id": "club_brugge",
+    "name": "Club Brugge",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 6,
+    "developmentLevel": 6
+  },
+  {
+    "id": "genk",
+    "name": "Genk",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 7,
+    "developmentLevel": 5
+  },
+  {
+    "id": "gent",
+    "name": "Gent",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 5,
+    "developmentLevel": 5
+  },
+  {
+    "id": "standard_liege",
+    "name": "Standard Liege",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 5,
+    "developmentLevel": 4
+  },
+  {
+    "id": "royal_antwerp",
+    "name": "Royal Antwerp",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "union_saint_gilloise",
+    "name": "Union Saint-Gilloise",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 4,
+    "developmentLevel": 5
+  },
+  {
+    "id": "mechelen",
+    "name": "Mechelen",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "charleroi",
+    "name": "Charleroi",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  },
+  {
+    "id": "cercle_brugge",
+    "name": "Cercle Brugge",
+    "country": "Belgium",
+    "league": "Belgian Pro League",
+    "youthLevel": 3,
+    "developmentLevel": 3
+  }
+]

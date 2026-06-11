@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youth Academy Generator & League Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1 data-i18n="appTitle">Youth Academy Generator</h1>
+      <p data-i18n="appSubtitle">Generate, develop, transfer and simulate European football youth squads.</p>
+    </div>
+    <button id="translateBtn" class="ghost-btn" title="Translate / Traduzir">PT</button>
+  </header>
+
+  <main>
+    <section id="startScreen" class="screen panel">
+      <div class="screen-title">
+        <h2 data-i18n="startTitle">Create or import a setup</h2>
+        <p data-i18n="startHelp">Choose teams from the database, create a custom club, or import a saved setup.</p>
+      </div>
+
+      <div class="grid two-cols">
+        <div class="card">
+          <h3 data-i18n="setupMode">Setup mode</h3>
+          <label class="radio-row">
+            <input type="radio" name="setupMode" value="generated" checked />
+            <span data-i18n="modeGenerated">Generate all youth players</span>
+          </label>
+          <label class="radio-row">
+            <input type="radio" name="setupMode" value="known" />
+            <span data-i18n="modeKnown">Use known-data seed and generate missing players</span>
+          </label>
+          <label class="radio-row">
+            <input type="radio" name="setupMode" value="manual" />
+            <span data-i18n="modeManual">Create empty teams and add players manually</span>
+          </label>
+
+          <div class="import-box">
+            <h3 data-i18n="importTitle">Import setup</h3>
+            <input type="file" id="importInput" accept="application/json" />
+            <small data-i18n="importHelp">Import a JSON export made by this app.</small>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="selectedTeams">Selected teams</h3>
+          <div id="selectedTeamsList" class="tag-list empty-state" data-i18n="noneSelected">No teams selected yet.</div>
+          <button id="startBtn" class="primary-btn wide" data-i18n="startButton">Start academy</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <div>
+            <h3 data-i18n="chooseTeams">Choose teams</h3>
+            <small data-i18n="chooseTeamsHelp">The included data covers eight major European leagues as editable starter data.</small>
+          </div>
+          <input type="search" id="teamSearch" placeholder="Search teams, countries, leagues..." data-i18n-placeholder="searchTeams" />
+        </div>
+        <div id="teamGrid" class="team-grid"></div>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="customTeamTitle">Create a new team</h3>
+        <div class="custom-team-form">
+          <input id="customTeamName" placeholder="Team name" data-i18n-placeholder="teamName" />
+          <input id="customTeamCountry" placeholder="Country" data-i18n-placeholder="country" />
+          <input id="customTeamLeague" placeholder="League" data-i18n-placeholder="league" />
+          <label><span data-i18n="youthLevel">Youth level</span><input id="customYouth" type="number" min="1" max="7" value="3" /></label>
+          <label><span data-i18n="developmentLevel">Development level</span><input id="customDev" type="number" min="1" max="7" value="3" /></label>
+          <button id="addCustomTeamBtn" class="secondary-btn" data-i18n="addCustomTeam">Add custom team</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="appScreen" class="screen hidden">
+      <div class="top-actions panel">
+        <button id="ageYearBtn" class="primary-btn" data-i18n="ageOneYear">+ 1 year</button>
+        <button id="exportBtn" class="secondary-btn" data-i18n="exportSetup">Export setup</button>
+        <button id="newSetupBtn" class="danger-btn" data-i18n="newSetup">New setup</button>
+        <span id="yearCounter" class="pill">Year 0</span>
+      </div>
+
+      <nav id="browserTabs" class="browser-tabs"></nav>
+      <section id="mainContent" class="panel content-panel"></section>
+    </section>
+  </main>
+
+  <dialog id="playerDialog" class="player-dialog">
+    <form method="dialog" id="playerForm">
+      <h3 id="playerDialogTitle">Player</h3>
+      <input type="hidden" id="playerId" />
+      <div class="form-grid">
+        <label><span data-i18n="playerName">Name</span><input id="playerName" required /></label>
+        <label><span data-i18n="nationality">Nationality</span><input id="playerNationality" required /></label>
+        <label><span data-i18n="age">Age</span><input id="playerAge" type="number" min="5" max="45" required /></label>
+        <label><span data-i18n="positions">Position(s)</span><input id="playerPositions" placeholder="ST, LW" required /></label>
+        <label><span data-i18n="height">Height</span><input id="playerHeight" type="number" min="90" max="230" required /></label>
+        <label><span data-i18n="foot">Dominant foot</span>
+          <select id="playerFoot">
+            <option>Right</option><option>Left</option><option>Both</option>
+          </select>
+        </label>
+        <label><span data-i18n="ovr">OVR</span><input id="playerOvr" type="number" min="0" max="99" required /></label>
+        <label><span data-i18n="potential">Potential</span><input id="playerPotential" type="number" min="0" max="99" required /></label>
+      </div>
+      <label class="full-label"><span data-i18n="qualitiesEditor">Qualities, one per line: Dribbling=4</span><textarea id="playerQualities" rows="5"></textarea></label>
+      <label class="full-label"><span data-i18n="traitsEditor">Development traits, comma-separated: Late bloomer, False positive, Goat</span><input id="playerTraits" /></label>
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost-btn" data-i18n="cancel">Cancel</button>
+        <button id="savePlayerBtn" value="default" class="primary-btn" data-i18n="savePlayer">Save player</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

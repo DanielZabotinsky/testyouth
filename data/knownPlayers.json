@@ -1,0 +1,287 @@
+[
+  {
+    "teamId": "barcelona",
+    "name": "Lamine Yamal",
+    "nationality": "Spain",
+    "age": 18,
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "height": 180,
+    "dominantFoot": "Left",
+    "ovr": 82,
+    "potential": 94,
+    "qualities": [
+      {
+        "name": "Dribbling",
+        "level": 6
+      },
+      {
+        "name": "Vision",
+        "level": 5
+      },
+      {
+        "name": "Ball control",
+        "level": 5
+      },
+      {
+        "name": "Pace",
+        "level": 4
+      }
+    ],
+    "traits": [
+      "Goat"
+    ]
+  },
+  {
+    "teamId": "barcelona",
+    "name": "Pau Cubarsi",
+    "nationality": "Spain",
+    "age": 19,
+    "positions": [
+      "CB"
+    ],
+    "height": 184,
+    "dominantFoot": "Right",
+    "ovr": 77,
+    "potential": 89,
+    "qualities": [
+      {
+        "name": "Marking",
+        "level": 4
+      },
+      {
+        "name": "Passing",
+        "level": 4
+      },
+      {
+        "name": "Defensive positioning",
+        "level": 4
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "real_madrid",
+    "name": "Endrick",
+    "nationality": "Brazil",
+    "age": 19,
+    "positions": [
+      "ST",
+      "CF"
+    ],
+    "height": 173,
+    "dominantFoot": "Left",
+    "ovr": 76,
+    "potential": 88,
+    "qualities": [
+      {
+        "name": "Finishing",
+        "level": 5
+      },
+      {
+        "name": "Strength",
+        "level": 4
+      },
+      {
+        "name": "Determination",
+        "level": 5
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "manchester_united",
+    "name": "Kobbie Mainoo",
+    "nationality": "England",
+    "age": 21,
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "height": 175,
+    "dominantFoot": "Right",
+    "ovr": 78,
+    "potential": 86,
+    "qualities": [
+      {
+        "name": "Ball control",
+        "level": 4
+      },
+      {
+        "name": "Passing",
+        "level": 4
+      },
+      {
+        "name": "Consistency",
+        "level": 3
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "arsenal",
+    "name": "Ethan Nwaneri",
+    "nationality": "England",
+    "age": 19,
+    "positions": [
+      "AM",
+      "RW"
+    ],
+    "height": 176,
+    "dominantFoot": "Left",
+    "ovr": 72,
+    "potential": 86,
+    "qualities": [
+      {
+        "name": "Dribbling",
+        "level": 4
+      },
+      {
+        "name": "Vision",
+        "level": 4
+      },
+      {
+        "name": "Long shots",
+        "level": 3
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "benfica",
+    "name": "Joao Rego",
+    "nationality": "Portugal",
+    "age": 21,
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "height": 178,
+    "dominantFoot": "Right",
+    "ovr": 67,
+    "potential": 82,
+    "qualities": [
+      {
+        "name": "Dribbling",
+        "level": 3
+      },
+      {
+        "name": "Vision",
+        "level": 3
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "sporting_cp",
+    "name": "Geovany Quenda",
+    "nationality": "Portugal",
+    "age": 19,
+    "positions": [
+      "RW",
+      "RM"
+    ],
+    "height": 172,
+    "dominantFoot": "Left",
+    "ovr": 73,
+    "potential": 87,
+    "qualities": [
+      {
+        "name": "Pace",
+        "level": 5
+      },
+      {
+        "name": "Dribbling",
+        "level": 4
+      },
+      {
+        "name": "Crossing",
+        "level": 3
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "ajax",
+    "name": "Jorrel Hato",
+    "nationality": "Netherlands",
+    "age": 20,
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "height": 182,
+    "dominantFoot": "Left",
+    "ovr": 76,
+    "potential": 87,
+    "qualities": [
+      {
+        "name": "Marking",
+        "level": 4
+      },
+      {
+        "name": "Passing",
+        "level": 4
+      },
+      {
+        "name": "Discipline",
+        "level": 4
+      }
+    ],
+    "traits": []
+  },
+  {
+    "teamId": "borussia_dortmund",
+    "name": "Julien Duranville",
+    "nationality": "Belgium",
+    "age": 20,
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "height": 170,
+    "dominantFoot": "Right",
+    "ovr": 69,
+    "potential": 84,
+    "qualities": [
+      {
+        "name": "Pace",
+        "level": 5
+      },
+      {
+        "name": "Dribbling",
+        "level": 4
+      }
+    ],
+    "traits": [
+      "Late bloomer"
+    ]
+  },
+  {
+    "teamId": "psv_eindhoven",
+    "name": "Isaac Babadi",
+    "nationality": "Netherlands",
+    "age": 21,
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "height": 179,
+    "dominantFoot": "Right",
+    "ovr": 70,
+    "potential": 84,
+    "qualities": [
+      {
+        "name": "Vision",
+        "level": 4
+      },
+      {
+        "name": "Ball control",
+        "level": 4
+      }
+    ],
+    "traits": []
+  }
+]
